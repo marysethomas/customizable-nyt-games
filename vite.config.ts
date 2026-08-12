@@ -10,7 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: "/nyt-wedding-games/",
+  base: "/customizable-nyt-games/",
   resolve: {
     alias: {
       // Alias @ to the src directory
